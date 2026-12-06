@@ -5,6 +5,10 @@ pick-and-place task) running entirely on an AMD Kria KR260: an int16 inference e
 250 MHz, with camera capture, scheduling and the robot control loop on the board's four Arm Cortex-A53 cores. It
 drives a real SO-101 arm at 30 Hz with no host PC.
 
+![The SO-101 arm picks up the bottle and places it in the bowl, with the policy running on the KR260 in the foreground](media/demo.gif)
+
+*The KR260 (front left) runs the whole policy; no PC is involved. Played at 1.5× speed.*
+
 ![System diagram](media/kr260_system.png)
 
 ## Results
