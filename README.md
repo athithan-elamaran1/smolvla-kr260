@@ -78,7 +78,4 @@ included here.
 
 ## Credits
 
-Built on [psamin/robotfpga](https://github.com/psamin/robotfpga) by Praneeth Samineni (MIT licence), which also
-holds the fine-tuned checkpoint. SmolVLA and the robot client and server come from Hugging Face
-[LeRobot](https://github.com/huggingface/lerobot). The SO-101 arm is from
-[TheRobotStudio](https://github.com/TheRobotStudio/SO-ARM100).
+Thanks to [psamin](https://github.com/psamin) for training the model.
